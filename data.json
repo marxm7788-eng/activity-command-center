@@ -75,7 +75,7 @@
   {
    "id": "R007",
    "date": "2026-11-23T02:20",
-   "request": "تسليم سيناريو الفيلم القصير THE LAST CALL: ١٩ مشهدًا + رسوم متحركة تجريبية (٤:٤٥)",
+   "request": "تسليم فيلم قصير تجريبي (سيناريو ومشاهد ورسوم متحركة)، غير منشور",
    "status": "done",
    "project": "قناة Pop Rocket Kids",
    "type": "video",
@@ -273,7 +273,7 @@
    "project": "قناة Pop Rocket Kids",
    "type": "publish",
    "owner": "المساعد",
-   "notes": "الأرقام الثلاثة بقيت Private.",
+   "notes": "ثلاثة شورتس بقيت خاصة.",
    "links": []
   },
   {
@@ -442,7 +442,7 @@
    "project": "قناة Pop Rocket Kids",
    "type": "request",
    "owner": "المساعد",
-   "notes": "قراءة فقط. ثلاثة شورتس أرقام ما زالت خاصة.",
+   "notes": "قراءة فقط. ثلاثة شورتس ما زالت خاصة.",
    "links": []
   }
  ],
@@ -669,75 +669,75 @@
   },
   {
    "id": "V11",
-   "title": "Number 1! Numbers for Kids #Shorts",
-   "channel": "Pop Rocket Kids",
+   "title": "فيديو غير منشور 1 (تفاصيله خاصة)",
+   "channel": "",
    "status": "review",
    "preview": "",
    "sources": "",
    "rights": "",
-   "date": "2026-11-30",
-   "yt_id": "sLf9QDDzQow",
-   "kind": "Short"
+   "date": "",
+   "yt_id": "",
+   "kind": ""
   },
   {
    "id": "V12",
-   "title": "Number 2! Numbers for Kids #Shorts",
-   "channel": "Pop Rocket Kids",
+   "title": "فيديو غير منشور 2 (تفاصيله خاصة)",
+   "channel": "",
    "status": "review",
    "preview": "",
    "sources": "",
    "rights": "",
-   "date": "2026-11-30",
-   "yt_id": "LZEUAuehe_8",
-   "kind": "Short"
+   "date": "",
+   "yt_id": "",
+   "kind": ""
   },
   {
    "id": "V13",
-   "title": "Number 3! Numbers for Kids #Shorts",
-   "channel": "Pop Rocket Kids",
+   "title": "فيديو غير منشور 3 (تفاصيله خاصة)",
+   "channel": "",
    "status": "review",
    "preview": "",
    "sources": "",
    "rights": "",
-   "date": "2026-11-30",
-   "yt_id": "7Z00kMbwYSA",
-   "kind": "Short"
+   "date": "",
+   "yt_id": "",
+   "kind": ""
   },
   {
    "id": "V14",
-   "title": "The Work No One Sees (فيديو تحفيزي ٢:٣٨)",
-   "channel": "تجربة بالإنجليزية",
+   "title": "فيديو غير منشور 4 (تفاصيله خاصة)",
+   "channel": "",
    "status": "review",
    "preview": "",
    "sources": "",
    "rights": "",
-   "date": "2026-11-22",
+   "date": "",
    "yt_id": "",
-   "kind": "طويل"
+   "kind": ""
   },
   {
    "id": "V15",
-   "title": "THE LAST CALL (فيلم قصير: رسوم تجريبية ٤:٤٥)",
-   "channel": "فيلم قصير",
+   "title": "فيديو غير منشور 5 (تفاصيله خاصة)",
+   "channel": "",
    "status": "review",
    "preview": "",
    "sources": "",
    "rights": "",
-   "date": "2026-11-23",
+   "date": "",
    "yt_id": "",
-   "kind": "طويل"
+   "kind": ""
   },
   {
    "id": "V16",
-   "title": "فيديو بأسلوب «من الصفر» ثلاثي الأبعاد (مرجع TikTok)",
-   "channel": "Pop Rocket Kids",
+   "title": "فيديو غير منشور 6 (تفاصيله خاصة)",
+   "channel": "",
    "status": "idea",
    "preview": "",
    "sources": "",
    "rights": "",
-   "date": "2026-12-01",
+   "date": "",
    "yt_id": "",
-   "kind": "فكرة"
+   "kind": ""
   }
  ],
  "accounts": [
