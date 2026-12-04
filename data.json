@@ -1,6 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-04T05:00"
+  "updated": "2026-12-04T14:20",
+  "version": 2
  },
  "requests": [
   {
@@ -408,6 +409,41 @@
    "owner": "المالك",
    "notes": "",
    "links": []
+  },
+  {
+   "id": "R037",
+   "date": "2026-12-04T04:29",
+   "request": "نشر لوحة مركز النشاط على GitHub Pages",
+   "status": "done",
+   "project": "لوحة مركز النشاط",
+   "type": "publish",
+   "owner": "المساعد",
+   "notes": "الصفحات الست تعمل. الموقع عام لأن Pages المجانية تتطلب مستودعًا عامًا.",
+   "links": [
+    "https://marxm7788-eng.github.io/activity-command-center/"
+   ]
+  },
+  {
+   "id": "R038",
+   "date": "2026-12-04T14:14",
+   "request": "طلب: تحسين اللوحة (الجوال، التعديل من الصفحة، تصحيح الفيديوهات)",
+   "status": "progress",
+   "project": "لوحة مركز النشاط",
+   "type": "build",
+   "owner": "المساعد",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R039",
+   "date": "2026-12-04T14:14",
+   "request": "تحقق من الفيديوهات السبعة في YouTube Studio: كلها مطابقة، وصُححت العناوين والروابط",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "request",
+   "owner": "المساعد",
+   "notes": "قراءة فقط. ثلاثة شورتس أرقام ما زالت خاصة.",
+   "links": []
   }
  ],
  "instructions": [
@@ -513,129 +549,195 @@
  "videos": [
   {
    "id": "V01",
-   "title": "قطار السحاب",
-   "channel": "Pop Rocket Kids",
-   "status": "published",
-   "preview": "",
-   "sources": "مولّد + لقطات حرة",
-   "rights": "إنتاج ذاتي"
-  },
-  {
-   "id": "V02",
-   "title": "Star Hunt",
-   "channel": "Pop Rocket Kids",
-   "status": "published",
-   "preview": "",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
-  },
-  {
-   "id": "V03",
-   "title": "Purple Star (Short)",
-   "channel": "Pop Rocket Kids",
-   "status": "published",
-   "preview": "",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
-  },
-  {
-   "id": "V04",
-   "title": "Orange Star (Short)",
-   "channel": "Pop Rocket Kids",
-   "status": "published",
-   "preview": "",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
-  },
-  {
-   "id": "V05",
-   "title": "Rory the Rocket Finds the Triangle! (الحلقة ٢)",
+   "title": "Rory the Rocket Finds the Triangle! Shapes for Kids | Pop Rocket Kids",
    "channel": "Pop Rocket Kids",
    "status": "published",
    "preview": "https://www.youtube.com/watch?v=TkR2osrwD3A",
-   "sources": "مولّد + تعليق صوتي",
-   "rights": "إنتاج ذاتي"
+   "sources": "تعليق صوتي",
+   "rights": "",
+   "date": "2026-12-03",
+   "yt_id": "TkR2osrwD3A",
+   "kind": "طويل"
   },
   {
-   "id": "V06",
-   "title": "شورت جديد ١",
+   "id": "V02",
+   "title": "The Cloud Train Can't Roll! Circles vs Squares Game for Kids",
    "channel": "Pop Rocket Kids",
    "status": "published",
-   "preview": "https://www.youtube.com/shorts/wCvVBszhJEw",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
+   "preview": "https://www.youtube.com/watch?v=72as3KYvCqQ",
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-01",
+   "yt_id": "72as3KYvCqQ",
+   "kind": "طويل"
   },
   {
-   "id": "V07",
-   "title": "شورت جديد ٢",
+   "id": "V03",
+   "title": "Star Hunt! Learn Red, Blue and Yellow with Rory the Rocket | Colours for Kids",
    "channel": "Pop Rocket Kids",
    "status": "published",
-   "preview": "https://www.youtube.com/shorts/fdqBZl5q1Nw",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
+   "preview": "https://www.youtube.com/watch?v=Zg4n1rXHHw0",
+   "sources": "",
+   "rights": "",
+   "date": "2026-11-30",
+   "yt_id": "Zg4n1rXHHw0",
+   "kind": "طويل"
   },
   {
-   "id": "V08",
-   "title": "شورت جديد ٣",
+   "id": "V04",
+   "title": "The Thirsty Garden! Help the Cloud Train Roll | Kids Story #Shorts",
    "channel": "Pop Rocket Kids",
    "status": "published",
    "preview": "https://www.youtube.com/shorts/Mr9UREA-rh8",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-03",
+   "yt_id": "Mr9UREA-rh8",
+   "kind": "Short"
+  },
+  {
+   "id": "V05",
+   "title": "Circle or Square? Which One Rolls? Shapes for Kids #Shorts",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/fdqBZl5q1Nw",
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-03",
+   "yt_id": "fdqBZl5q1Nw",
+   "kind": "Short"
+  },
+  {
+   "id": "V06",
+   "title": "The Cloud Train Rolls! Happy Ending Kids Story #Shorts",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/wCvVBszhJEw",
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-03",
+   "yt_id": "wCvVBszhJEw",
+   "kind": "Short"
+  },
+  {
+   "id": "V07",
+   "title": "Green Star! Learn Green with Rory the Rocket | Colours for Kids #Shorts",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/hAgff4iiK0Y",
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-01",
+   "yt_id": "hAgff4iiK0Y",
+   "kind": "Short"
+  },
+  {
+   "id": "V08",
+   "title": "Purple Star! Learn Purple with Rory the Rocket | Colours for Kids #Shorts",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/htFl1ef57yU",
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-01",
+   "yt_id": "htFl1ef57yU",
+   "kind": "Short"
   },
   {
    "id": "V09",
-   "title": "شورت الأرقام ١",
+   "title": "Orange Star! Learn Orange with Rory the Rocket | Colours for Kids #Shorts",
    "channel": "Pop Rocket Kids",
-   "status": "review",
-   "preview": "",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/kptIjDW3bO4",
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-01",
+   "yt_id": "kptIjDW3bO4",
+   "kind": "Short"
   },
   {
    "id": "V10",
-   "title": "شورت الأرقام ٢",
+   "title": "Rory the Rocket Finds Red, Blue and Yellow Stars! #Shorts",
    "channel": "Pop Rocket Kids",
-   "status": "review",
-   "preview": "",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/9CQfxUoRjLk",
+   "sources": "",
+   "rights": "",
+   "date": "2026-11-30",
+   "yt_id": "9CQfxUoRjLk",
+   "kind": "Short"
   },
   {
    "id": "V11",
-   "title": "شورت الأرقام ٣",
+   "title": "Number 1! Numbers for Kids #Shorts",
    "channel": "Pop Rocket Kids",
    "status": "review",
    "preview": "",
-   "sources": "مولّد",
-   "rights": "إنتاج ذاتي"
+   "sources": "",
+   "rights": "",
+   "date": "2026-11-30",
+   "yt_id": "sLf9QDDzQow",
+   "kind": "Short"
   },
   {
    "id": "V12",
-   "title": "The Work No One Sees",
-   "channel": "قناة تحفيزية (تجربة)",
+   "title": "Number 2! Numbers for Kids #Shorts",
+   "channel": "Pop Rocket Kids",
    "status": "review",
    "preview": "",
-   "sources": "لقطات حرة",
-   "rights": "غير مؤكد"
+   "sources": "",
+   "rights": "",
+   "date": "2026-11-30",
+   "yt_id": "LZEUAuehe_8",
+   "kind": "Short"
   },
   {
    "id": "V13",
-   "title": "THE LAST CALL (رسوم تجريبية)",
-   "channel": "فيلم قصير",
+   "title": "Number 3! Numbers for Kids #Shorts",
+   "channel": "Pop Rocket Kids",
    "status": "review",
    "preview": "",
-   "sources": "مولّد + صوت اصطناعي",
-   "rights": "غير مؤكد"
+   "sources": "",
+   "rights": "",
+   "date": "2026-11-30",
+   "yt_id": "7Z00kMbwYSA",
+   "kind": "Short"
   },
   {
    "id": "V14",
-   "title": "فيديو من الصفر بأسلوب Minecraft ثلاثي الأبعاد",
+   "title": "The Work No One Sees (فيديو تحفيزي ٢:٣٨)",
+   "channel": "تجربة بالإنجليزية",
+   "status": "review",
+   "preview": "",
+   "sources": "",
+   "rights": "",
+   "date": "2026-11-22",
+   "yt_id": "",
+   "kind": "طويل"
+  },
+  {
+   "id": "V15",
+   "title": "THE LAST CALL (فيلم قصير: رسوم تجريبية ٤:٤٥)",
+   "channel": "فيلم قصير",
+   "status": "review",
+   "preview": "",
+   "sources": "",
+   "rights": "",
+   "date": "2026-11-23",
+   "yt_id": "",
+   "kind": "طويل"
+  },
+  {
+   "id": "V16",
+   "title": "فيديو بأسلوب «من الصفر» ثلاثي الأبعاد (مرجع TikTok)",
    "channel": "Pop Rocket Kids",
    "status": "idea",
    "preview": "",
-   "sources": "لم يُحدد",
-   "rights": "غير مؤكد"
+   "sources": "",
+   "rights": "",
+   "date": "2026-12-01",
+   "yt_id": "",
+   "kind": "فكرة"
   }
  ],
  "accounts": [
@@ -686,182 +788,156 @@
    "task": "إرسال الصور المصغرة لقناة Pop Rocket Kids",
    "project": "قناة Pop Rocket Kids",
    "next_step": "تحقق هاتف القناة من المالك",
-   "due": "2026-12-06",
+   "due": "",
    "status": "blocked",
    "steps": [
-    "طلب الرمز من المالك",
-    "رفع ٣٠ صورة",
-    "تفعيل ربط المحتوى"
+    "الرفع محجوب حتى يتحقق المالك من هاتف القناة"
    ],
-   "files": []
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T02",
    "task": "إنتاج الحلقة ٣ والشورتس الجديدة",
    "project": "قناة Pop Rocket Kids",
    "next_step": "اختيار الموضوع من أداء الحلقة ٢",
-   "due": "2026-12-08",
+   "due": "",
    "status": "progress",
-   "steps": [
-    "كتابة السيناريو",
-    "بناء المشاهد",
-    "مراجعة وعرض"
-   ],
-   "files": []
+   "steps": [],
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T03",
    "task": "قراءة أداء القناة بعد ٧ أيام",
    "project": "قناة Pop Rocket Kids",
    "next_step": "فتح تحليلات Studio",
-   "due": "2026-12-10",
+   "due": "",
    "status": "waiting",
-   "steps": [
-    "مشاهدات",
-    "ساعات المشاهدة",
-    "مشتركون"
-   ],
-   "files": []
+   "steps": [],
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T04",
    "task": "تسليم بنك Lanthanides & Actinides",
    "project": "بنوك الأسئلة",
    "next_step": "دمج المقالي وتدقيق الاختياري",
-   "due": "2026-12-05",
+   "due": "",
    "status": "progress",
    "steps": [
     "٥٠ اختياري",
     "٢٥ صح/خطأ",
     "دمج المقالي"
    ],
-   "files": []
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T05",
    "task": "استلام رد المشرف على ورقة Biosensors",
    "project": "الأبحاث العلمية",
    "next_step": "سؤال المالك عن رد الدكتورة",
-   "due": "2026-12-05",
+   "due": "",
    "status": "waiting",
-   "steps": [
-    "مراجعة الترقيم",
-    "جداول علمية"
-   ],
-   "files": []
+   "steps": [],
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T06",
    "task": "أوراق الزميلين الآخرين",
    "project": "الأبحاث العلمية",
    "next_step": "جمع المراجع منه",
-   "due": "2026-12-12",
+   "due": "",
    "status": "waiting",
-   "steps": [
-    "جمع المراجع",
-    "كتابة الورقة",
-    "عرض"
-   ],
-   "files": []
+   "steps": [],
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T07",
    "task": "إكمال عرض Polymers",
    "project": "العروض التقديمية",
    "next_step": "أسماء أعضاء المجموعة",
-   "due": "2026-12-06",
+   "due": "",
    "status": "waiting",
-   "steps": [
-    "ثلاثة شعارات",
-    "تحقق من المصادر"
-   ],
-   "files": []
+   "steps": [],
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T08",
    "task": "تحسين حساب Fiverr",
    "project": "العروض التقديمية",
    "next_step": "المالك يعيد تعيين كلمة المرور",
-   "due": "2026-12-07",
+   "due": "",
    "status": "blocked",
    "steps": [
     "الملف الشخصي",
     "الخدمات",
     "الأسعار"
    ],
-   "files": []
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T09",
    "task": "جولة مراجعة جديدة لمنصة الإرشاد",
    "project": "منصة الإرشاد الأكاديمي",
    "next_step": "فحص صفحات الطالب والنماذج بعد إصلاح العرض",
-   "due": "2026-12-08",
+   "due": "",
    "status": "progress",
    "steps": [
-    "الصفحات الطلابية",
-    "النماذج",
-    "تسليم الطلبات"
+    "فحص الصفحات الطلابية والنماذج بعد إصلاح العرض"
    ],
    "files": [
     "https://marxm7788-eng.github.io/advising-platform-demo/"
-   ]
-  },
-  {
-   "id": "T10",
-   "task": "نموذج الكلية: تدقيق عام لمنصة الامتحانات",
-   "project": "منصة جداول الامتحانات",
-   "next_step": "مراجعة المعاينة الحالية",
-   "due": "2026-12-09",
-   "status": "progress",
-   "steps": [
-    "توليد الجداول",
-    "التوزيع",
-    "التصدير"
    ],
-   "files": [
-    "https://marxm7788-eng.github.io/exam-platform-demo/"
-   ]
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T11",
    "task": "طلب Kapadia",
    "project": "دعم تكاليف الدراسة",
    "next_step": "بيانات إضافية من المالك",
-   "due": "2026-12-10",
+   "due": "",
    "status": "waiting",
    "steps": [
     "العنوان",
     "تواريخ القيد",
     "التوصية"
    ],
-   "files": []
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T12",
    "task": "متابعة ردود المنظمات",
    "project": "دعم تكاليف الدراسة",
    "next_step": "فحص البريد الثاني",
-   "due": "2026-12-07",
+   "due": "",
    "status": "progress",
    "steps": [],
-   "files": []
+   "files": [],
+   "updated": "2026-12-04T14:20"
   },
   {
    "id": "T13",
-   "task": "لوحة مركز النشاط",
+   "task": "لوحة مركز النشاط: تحسين الجوال والتعديل من الصفحة",
    "project": "لوحة مركز النشاط",
-   "next_step": "التسجيل المستمر والتأكيد اليومي",
-   "due": "2026-12-05",
+   "next_step": "نشر النسخة المحسّنة وتأكيدها",
+   "due": "",
    "status": "progress",
    "steps": [
-    "النشر",
-    "الصفحات الستة",
-    "التسجيل"
+    "تحسين الجوال",
+    "إضافة وتعديل من الصفحة",
+    "تصحيح بيانات الفيديو"
    ],
    "files": [
     "https://marxm7788-eng.github.io/activity-command-center/"
-   ]
+   ],
+   "updated": "2026-12-04T14:20"
   }
  ]
 }
