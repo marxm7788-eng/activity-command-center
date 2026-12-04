@@ -1,0 +1,867 @@
+{
+ "meta": {
+  "updated": "2026-12-04T05:00"
+ },
+ "requests": [
+  {
+   "id": "R001",
+   "date": "2026-11-21T20:26",
+   "request": "بداية العمل: طلب تجهيز منصتين لعميد الكلية",
+   "status": "done",
+   "project": "منصة جداول الامتحانات",
+   "type": "build",
+   "owner": "المساعد",
+   "notes": "بدأت المحادثة وتحدد نطاق منصة جداول الامتحانات ومنصة الإرشاد.",
+   "links": []
+  },
+  {
+   "id": "R002",
+   "date": "2026-11-21T21:06",
+   "request": "تفويض: استمر في بناء منصة الامتحانات بدون سؤال",
+   "status": "done",
+   "project": "منصة جداول الامتحانات",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "قاعدة: التصرف في قرارات التنفيذ على المنصات.",
+   "links": []
+  },
+  {
+   "id": "R003",
+   "date": "2026-11-21T21:41",
+   "request": "تفضيل تفاعلات واتساب: لا إعجاب 👍، استخدم ❤️",
+   "status": "done",
+   "project": "عام",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R004",
+   "date": "2026-11-21T21:42",
+   "request": "صوت المساعد: أنثى",
+   "status": "done",
+   "project": "عام",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R005",
+   "date": "2026-11-22T04:31",
+   "request": "إنشاء مستودع المنصة الخاص على GitHub",
+   "status": "done",
+   "project": "منصة جداول الامتحانات",
+   "type": "account",
+   "owner": "المساعد",
+   "notes": "مستودع خاص باسم exam-platform.",
+   "links": []
+  },
+  {
+   "id": "R006",
+   "date": "2026-11-22T04:39",
+   "request": "نشر معاينة عامة لمنصة الامتحانات (بيانات تجريبية)",
+   "status": "done",
+   "project": "منصة جداول الامتحانات",
+   "type": "publish",
+   "owner": "المساعد",
+   "notes": "المستودع الأصلي يبقى خاصًا.",
+   "links": [
+    "https://marxm7788-eng.github.io/exam-platform-demo/"
+   ]
+  },
+  {
+   "id": "R007",
+   "date": "2026-11-23T02:20",
+   "request": "تسليم سيناريو الفيلم القصير THE LAST CALL: ١٩ مشهدًا + رسوم متحركة تجريبية (٤:٤٥)",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "video",
+   "owner": "المساعد",
+   "notes": "لم يُحدد إن كان للربح.",
+   "links": []
+  },
+  {
+   "id": "R008",
+   "date": "2026-11-23T21:52",
+   "request": "عرض Osteomyelitis لعميل: شريحة عنوان + فيديوهين قصيرين",
+   "status": "done",
+   "project": "العروض التقديمية",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R009",
+   "date": "2026-11-24T02:00",
+   "request": "عرض Osteomyelitis السريري (١٥ شريحة) بعناصر مسمّاة للانتقالات",
+   "status": "done",
+   "project": "العروض التقديمية",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R010",
+   "date": "2026-11-24T04:44",
+   "request": "نشر منصة الإرشاد الأكاديمي على GitHub Pages",
+   "status": "done",
+   "project": "منصة الإرشاد الأكاديمي",
+   "type": "publish",
+   "owner": "المساعد",
+   "notes": "بعد خطوة تحقق GitHub.",
+   "links": [
+    "https://marxm7788-eng.github.io/advising-platform-demo/"
+   ]
+  },
+  {
+   "id": "R011",
+   "date": "2026-11-24T07:27",
+   "request": "قاعدة Fiverr: اقترح كل تغيير وأنا أوافق أو أرفض",
+   "status": "done",
+   "project": "العروض التقديمية",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R012",
+   "date": "2026-11-24T07:39",
+   "request": "تعذر دخول Fiverr (طلب رمز SMS ورُفضت إعادة المحاولة)",
+   "status": "blocked",
+   "project": "العروض التقديمية",
+   "type": "account",
+   "owner": "المساعد",
+   "notes": "يحتاج إعادة تعيين كلمة المرور بواسطة صاحب الحساب.",
+   "links": []
+  },
+  {
+   "id": "R013",
+   "date": "2026-11-25T15:58",
+   "request": "مراجعة ١: سبع نقاط تعديل في منصة الإرشاد منشورة",
+   "status": "done",
+   "project": "منصة الإرشاد الأكاديمي",
+   "type": "build",
+   "owner": "المساعد",
+   "notes": "",
+   "links": [
+    "https://marxm7788-eng.github.io/advising-platform-demo/"
+   ]
+  },
+  {
+   "id": "R014",
+   "date": "2026-11-25T21:41",
+   "request": "مراجعة ٢: ١٤+ نقطة (سلسلة الموافقات، الفصول، النسخ الاحتياطي…)",
+   "status": "done",
+   "project": "منصة الإرشاد الأكاديمي",
+   "type": "build",
+   "owner": "المساعد",
+   "notes": "",
+   "links": [
+    "https://marxm7788-eng.github.io/advising-platform-demo/"
+   ]
+  },
+  {
+   "id": "R015",
+   "date": "2026-11-25T20:07",
+   "request": "قاعدة: لا تضف أشياء من دماغك، انسخ ما أطلبه بالضبط",
+   "status": "done",
+   "project": "عام",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R016",
+   "date": "2026-11-25T10:38",
+   "request": "إعادة تنسيق ورقة Biosensors (خط ١٢، عناوين ١٦، أشكال من ١٠ مصادر)",
+   "status": "done",
+   "project": "الأبحاث العلمية",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R017",
+   "date": "2026-11-26T02:37",
+   "request": "نسخة ٢٠ صفحة من ورقة Biosensors (Word + PDF) بعد ملاحظات المشرف",
+   "status": "done",
+   "project": "الأبحاث العلمية",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "ردّه على النسخة لم يصل بعد.",
+   "links": []
+  },
+  {
+   "id": "R018",
+   "date": "2026-11-25T23:36",
+   "request": "تسليم قناة يوتيوب بالكامل للمساعد (الهدف: مشتركون وربح)",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R019",
+   "date": "2026-11-26T00:50",
+   "request": "ريلز v2/v2b بالإنجليزية مع تعليق صوتي ولقطات حرة الترخيص",
+   "status": "waiting",
+   "project": "قناة Pop Rocket Kids",
+   "type": "video",
+   "owner": "المساعد",
+   "notes": "لم يصل رأيه فيهما.",
+   "links": []
+  },
+  {
+   "id": "R020",
+   "date": "2026-11-27T23:12",
+   "request": "مراجعة عرض Polymers: كل نقطة من المصادر فقط",
+   "status": "progress",
+   "project": "العروض التقديمية",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "بانتظار أسماء أعضاء المجموعة.",
+   "links": []
+  },
+  {
+   "id": "R021",
+   "date": "2026-11-29T21:59",
+   "request": "تسجيل دخول Muse بعد إعادة حفظ البيانات في الخزنة",
+   "status": "done",
+   "project": "عام",
+   "type": "account",
+   "owner": "المساعد",
+   "notes": "جلسة محفوظة تعمل.",
+   "links": []
+  },
+  {
+   "id": "R022",
+   "date": "2026-11-29T22:00",
+   "request": "قاعدة Muse: أتعامل وأوافق، وأرجع له قبل المال أو الرسائل باسمه أو النشر",
+   "status": "done",
+   "project": "عام",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R023",
+   "date": "2026-11-30T11:09",
+   "request": "مراجعة عرض Elimination وإرسال PPTX + PDF",
+   "status": "done",
+   "project": "العروض التقديمية",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "أُضيفت شريحتان وأُصلحت التسميات.",
+   "links": []
+  },
+  {
+   "id": "R024",
+   "date": "2026-12-01T11:51",
+   "request": "نشر ٣ شورتس ملونة وفيديو قطار السحاب Public",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "publish",
+   "owner": "المساعد",
+   "notes": "الأرقام الثلاثة بقيت Private.",
+   "links": []
+  },
+  {
+   "id": "R025",
+   "date": "2026-12-01T16:51",
+   "request": "الصور المصغرة جاهزة لكن الرفع محجوب حتى تحقق الهاتف",
+   "status": "blocked",
+   "project": "قناة Pop Rocket Kids",
+   "type": "video",
+   "owner": "المساعد",
+   "notes": "يلزم تحقق هاتف القناة.",
+   "links": []
+  },
+  {
+   "id": "R026",
+   "date": "2026-12-01T17:35",
+   "request": "صفحة تبرع PayPal لتكاليف الدراسة (نص إنجليزي)",
+   "status": "done",
+   "project": "دعم تكاليف الدراسة",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R027",
+   "date": "2026-12-01T18:51",
+   "request": "إرسال ٤ رسائل منظمات دعم الطلاب من البريد الثاني",
+   "status": "done",
+   "project": "دعم تكاليف الدراسة",
+   "type": "request",
+   "owner": "المساعد",
+   "notes": "ردّت منظمة واحدة بالرفض.",
+   "links": []
+  },
+  {
+   "id": "R028",
+   "date": "2026-12-02T15:58",
+   "request": "تفويض كامل لقناة يوتيوب وMuse: اعمل مباشرة بدون انتظار رأيي",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "الهدف: ربح خلال أسبوعين.",
+   "links": []
+  },
+  {
+   "id": "R029",
+   "date": "2026-12-02T18:07",
+   "request": "قائمة تشغيل Learning Games: ٩ فيديوهات (خاصة)",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "publish",
+   "owner": "المساعد",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R030",
+   "date": "2026-12-02T08:35",
+   "request": "بنك Reaction Mechanisms: ٧٠ اختياري + ٣٠ صح/خطأ + مقالي (Word + PDF)",
+   "status": "done",
+   "project": "بنوك الأسئلة",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "",
+   "links": []
+  },
+  {
+   "id": "R031",
+   "date": "2026-12-02T20:35",
+   "request": "إرسال رسائل لقائمة جمعيات خليجية بعد أمره",
+   "status": "done",
+   "project": "دعم تكاليف الدراسة",
+   "type": "request",
+   "owner": "المساعد",
+   "notes": "تم تخطي العناوين غير الموثقة.",
+   "links": []
+  },
+  {
+   "id": "R032",
+   "date": "2026-12-02T22:00",
+   "request": "بنك Lanthanides & Actinides: ٥٠ اختياري + ٢٥ صح/خطأ + مقالي",
+   "status": "progress",
+   "project": "بنوك الأسئلة",
+   "type": "doc",
+   "owner": "المساعد",
+   "notes": "غير مُسلّم بعد.",
+   "links": []
+  },
+  {
+   "id": "R033",
+   "date": "2026-12-03T21:06",
+   "request": "الحلقة ٢ Rory and the Triangle Hat (٥:١١) + ٣ شورتس جديدة: نشر Public بأمره",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "publish",
+   "owner": "المساعد",
+   "notes": "نسخة مضغوطة ١٧MB منشورة؛ الأصل ٣٠٫٦MB محفوظ.",
+   "links": [
+    "https://www.youtube.com/watch?v=TkR2osrwD3A"
+   ]
+  },
+  {
+   "id": "R034",
+   "date": "2026-12-03T21:11",
+   "request": "القناة: ١٤ مشاهدة آخر ٧ أيام، ٠ مشترك",
+   "status": "done",
+   "project": "قناة Pop Rocket Kids",
+   "type": "request",
+   "owner": "المساعد",
+   "notes": "قراءة فقط من Studio.",
+   "links": []
+  },
+  {
+   "id": "R035",
+   "date": "2026-12-04T04:17",
+   "request": "طلب: لوحة مركز النشاط (Activity Command Center)",
+   "status": "done",
+   "project": "لوحة مركز النشاط",
+   "type": "build",
+   "owner": "المساعد",
+   "notes": "اللغة عربي، والاستضافة على GitHub بطلبه.",
+   "links": []
+  },
+  {
+   "id": "R036",
+   "date": "2026-12-04T04:18",
+   "request": "قاعدة: سجّل كل العمل فورًا في ملف البيانات، لا حذف، لا أسماء حقيقية",
+   "status": "done",
+   "project": "لوحة مركز النشاط",
+   "type": "instruction",
+   "owner": "المالك",
+   "notes": "",
+   "links": []
+  }
+ ],
+ "instructions": [
+  {
+   "id": "I01",
+   "rule": "تسجيل مستمر",
+   "text": "سجّل كل طلب ومهمة وتغيير حالة وفيديو وحساب وتعليمة في ملف البيانات خلال دقيقة، ولا تحذف صفوفًا (حدّث الحالة فقط).",
+   "date": "2026-12-04",
+   "project": "عام"
+  },
+  {
+   "id": "I02",
+   "rule": "خصوصية السجل",
+   "text": "سجّل أسماء المستخدمين وأسماء المشاريع فقط، وليس الأسماء الحقيقية ولا البريد ولا الهواتف ولا كلمات المرور.",
+   "date": "2026-12-04",
+   "project": "عام"
+  },
+  {
+   "id": "I03",
+   "rule": "إبلاغ فشل التسجيل",
+   "text": "إذا فشل التسجيل أبلغه فورًا ولا تتخطاه. وفي كل يوم أؤكد اكتمال السجل وأذكر الناقص.",
+   "date": "2026-12-04",
+   "project": "عام"
+  },
+  {
+   "id": "I04",
+   "rule": "اللغة",
+   "text": "يتحدث بالعامية المصرية، والرد بالعامية المصرية بصيغة المؤنث.",
+   "date": "2026-11-21",
+   "project": "عام"
+  },
+  {
+   "id": "I05",
+   "rule": "لا إعجاب",
+   "text": "لا تتفاعل بـ 👍 على واتساب، استخدم ❤️.",
+   "date": "2026-11-21",
+   "project": "عام"
+  },
+  {
+   "id": "I06",
+   "rule": "لا تخترع",
+   "text": "لا تضف أشياء من عندك. عندما يقول انسخ كذا انسخه بالضبط، والمحتوى فقط يتغير.",
+   "date": "2026-11-25",
+   "project": "عام"
+  },
+  {
+   "id": "I07",
+   "rule": "تحقق من المرتبط",
+   "text": "عند تنفيذ مهمة راجع الأشياء المرتبطة بها وعدّلها أيضًا (الحركات والمكوّنات).",
+   "date": "2026-11-25",
+   "project": "المنصات"
+  },
+  {
+   "id": "I08",
+   "rule": "المحتوى الأكاديمي من المصادر",
+   "text": "كل معلومة في الأوراق والعروض مربوطة بمرجعها، بدون معلومات من خارج المصادر.",
+   "date": "2026-11-27",
+   "project": "الأبحاث"
+  },
+  {
+   "id": "I09",
+   "rule": "Fiverr بالموافقة",
+   "text": "اقترح كل تغيير على حساب Fiverr وهو يوافق أو يرفض. لا إنفاق ولا ردود على العملاء باسمه بدون موافقة.",
+   "date": "2026-11-24",
+   "project": "العروض التقديمية"
+  },
+  {
+   "id": "I10",
+   "rule": "Muse",
+   "text": "أتعامل مع Muse وأوافق على الطلبات الروتينية، وأرجع له قبل المال أو الرسائل باسمه أو النشر.",
+   "date": "2026-11-29",
+   "project": "قناة Pop Rocket Kids"
+  },
+  {
+   "id": "I11",
+   "rule": "القناة بتفويض كامل",
+   "text": "إدارة قناة يوتيوب وMuse مباشرة بدون انتظار رأيه. الهدف ربح خلال أسبوعين. لا إنفاق مالي مذكور.",
+   "date": "2026-12-02",
+   "project": "قناة Pop Rocket Kids"
+  },
+  {
+   "id": "I12",
+   "rule": "الفيديو بالإنجليزية",
+   "text": "محتوى القناة بالإنجليزية، بتعليق صوتي ولقطات حقيقية أو متحركة احترافية، وليس صورة ثابتة مع تكبير.",
+   "date": "2026-11-26",
+   "project": "قناة Pop Rocket Kids"
+  },
+  {
+   "id": "I13",
+   "rule": "البريد لدعم الدراسة",
+   "text": "الإرسال من البريد الثاني فقط وللقوائم التي يوافق عليها بنفسه، وليس تفويضًا عامًا.",
+   "date": "2026-12-02",
+   "project": "دعم تكاليف الدراسة"
+  },
+  {
+   "id": "I14",
+   "rule": "بنوك الأسئلة",
+   "text": "تتبع صياغة الكتاب، والحذف فقط عند التقليص مع توزيع على المواضيع.",
+   "date": "2026-12-02",
+   "project": "بنوك الأسئلة"
+  }
+ ],
+ "videos": [
+  {
+   "id": "V01",
+   "title": "قطار السحاب",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "",
+   "sources": "مولّد + لقطات حرة",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V02",
+   "title": "Star Hunt",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V03",
+   "title": "Purple Star (Short)",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V04",
+   "title": "Orange Star (Short)",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V05",
+   "title": "Rory the Rocket Finds the Triangle! (الحلقة ٢)",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/watch?v=TkR2osrwD3A",
+   "sources": "مولّد + تعليق صوتي",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V06",
+   "title": "شورت جديد ١",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/wCvVBszhJEw",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V07",
+   "title": "شورت جديد ٢",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/fdqBZl5q1Nw",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V08",
+   "title": "شورت جديد ٣",
+   "channel": "Pop Rocket Kids",
+   "status": "published",
+   "preview": "https://www.youtube.com/shorts/Mr9UREA-rh8",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V09",
+   "title": "شورت الأرقام ١",
+   "channel": "Pop Rocket Kids",
+   "status": "review",
+   "preview": "",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V10",
+   "title": "شورت الأرقام ٢",
+   "channel": "Pop Rocket Kids",
+   "status": "review",
+   "preview": "",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V11",
+   "title": "شورت الأرقام ٣",
+   "channel": "Pop Rocket Kids",
+   "status": "review",
+   "preview": "",
+   "sources": "مولّد",
+   "rights": "إنتاج ذاتي"
+  },
+  {
+   "id": "V12",
+   "title": "The Work No One Sees",
+   "channel": "قناة تحفيزية (تجربة)",
+   "status": "review",
+   "preview": "",
+   "sources": "لقطات حرة",
+   "rights": "غير مؤكد"
+  },
+  {
+   "id": "V13",
+   "title": "THE LAST CALL (رسوم تجريبية)",
+   "channel": "فيلم قصير",
+   "status": "review",
+   "preview": "",
+   "sources": "مولّد + صوت اصطناعي",
+   "rights": "غير مؤكد"
+  },
+  {
+   "id": "V14",
+   "title": "فيديو من الصفر بأسلوب Minecraft ثلاثي الأبعاد",
+   "channel": "Pop Rocket Kids",
+   "status": "idea",
+   "preview": "",
+   "sources": "لم يُحدد",
+   "rights": "غير مؤكد"
+  }
+ ],
+ "accounts": [
+  {
+   "platform": "YouTube",
+   "handle": "poprocketkidstv",
+   "status": "نشط. تحقق الهاتف معلق"
+  },
+  {
+   "platform": "GitHub",
+   "handle": "marxm7788-eng",
+   "status": "متصل"
+  },
+  {
+   "platform": "Muse (Meta)",
+   "handle": "حساب Muse",
+   "status": "متصل"
+  },
+  {
+   "platform": "Fiverr",
+   "handle": "حساب Fiverr",
+   "status": "محظور مؤقتًا"
+  },
+  {
+   "platform": "Telegram",
+   "handle": "قناة الملفات",
+   "status": "متصل"
+  },
+  {
+   "platform": "PayPal",
+   "handle": "صفحة التبرع",
+   "status": "نشطة"
+  },
+  {
+   "platform": "Canva",
+   "handle": "بدون حساب",
+   "status": "رابط تحرير مشترك فقط"
+  },
+  {
+   "platform": "البريد الثاني",
+   "handle": "بريد الإرسال",
+   "status": "متصل"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "T01",
+   "task": "إرسال الصور المصغرة لقناة Pop Rocket Kids",
+   "project": "قناة Pop Rocket Kids",
+   "next_step": "تحقق هاتف القناة من المالك",
+   "due": "2026-12-06",
+   "status": "blocked",
+   "steps": [
+    "طلب الرمز من المالك",
+    "رفع ٣٠ صورة",
+    "تفعيل ربط المحتوى"
+   ],
+   "files": []
+  },
+  {
+   "id": "T02",
+   "task": "إنتاج الحلقة ٣ والشورتس الجديدة",
+   "project": "قناة Pop Rocket Kids",
+   "next_step": "اختيار الموضوع من أداء الحلقة ٢",
+   "due": "2026-12-08",
+   "status": "progress",
+   "steps": [
+    "كتابة السيناريو",
+    "بناء المشاهد",
+    "مراجعة وعرض"
+   ],
+   "files": []
+  },
+  {
+   "id": "T03",
+   "task": "قراءة أداء القناة بعد ٧ أيام",
+   "project": "قناة Pop Rocket Kids",
+   "next_step": "فتح تحليلات Studio",
+   "due": "2026-12-10",
+   "status": "waiting",
+   "steps": [
+    "مشاهدات",
+    "ساعات المشاهدة",
+    "مشتركون"
+   ],
+   "files": []
+  },
+  {
+   "id": "T04",
+   "task": "تسليم بنك Lanthanides & Actinides",
+   "project": "بنوك الأسئلة",
+   "next_step": "دمج المقالي وتدقيق الاختياري",
+   "due": "2026-12-05",
+   "status": "progress",
+   "steps": [
+    "٥٠ اختياري",
+    "٢٥ صح/خطأ",
+    "دمج المقالي"
+   ],
+   "files": []
+  },
+  {
+   "id": "T05",
+   "task": "استلام رد المشرف على ورقة Biosensors",
+   "project": "الأبحاث العلمية",
+   "next_step": "سؤال المالك عن رد الدكتورة",
+   "due": "2026-12-05",
+   "status": "waiting",
+   "steps": [
+    "مراجعة الترقيم",
+    "جداول علمية"
+   ],
+   "files": []
+  },
+  {
+   "id": "T06",
+   "task": "أوراق الزميلين الآخرين",
+   "project": "الأبحاث العلمية",
+   "next_step": "جمع المراجع منه",
+   "due": "2026-12-12",
+   "status": "waiting",
+   "steps": [
+    "جمع المراجع",
+    "كتابة الورقة",
+    "عرض"
+   ],
+   "files": []
+  },
+  {
+   "id": "T07",
+   "task": "إكمال عرض Polymers",
+   "project": "العروض التقديمية",
+   "next_step": "أسماء أعضاء المجموعة",
+   "due": "2026-12-06",
+   "status": "waiting",
+   "steps": [
+    "ثلاثة شعارات",
+    "تحقق من المصادر"
+   ],
+   "files": []
+  },
+  {
+   "id": "T08",
+   "task": "تحسين حساب Fiverr",
+   "project": "العروض التقديمية",
+   "next_step": "المالك يعيد تعيين كلمة المرور",
+   "due": "2026-12-07",
+   "status": "blocked",
+   "steps": [
+    "الملف الشخصي",
+    "الخدمات",
+    "الأسعار"
+   ],
+   "files": []
+  },
+  {
+   "id": "T09",
+   "task": "جولة مراجعة جديدة لمنصة الإرشاد",
+   "project": "منصة الإرشاد الأكاديمي",
+   "next_step": "فحص صفحات الطالب والنماذج بعد إصلاح العرض",
+   "due": "2026-12-08",
+   "status": "progress",
+   "steps": [
+    "الصفحات الطلابية",
+    "النماذج",
+    "تسليم الطلبات"
+   ],
+   "files": [
+    "https://marxm7788-eng.github.io/advising-platform-demo/"
+   ]
+  },
+  {
+   "id": "T10",
+   "task": "نموذج الكلية: تدقيق عام لمنصة الامتحانات",
+   "project": "منصة جداول الامتحانات",
+   "next_step": "مراجعة المعاينة الحالية",
+   "due": "2026-12-09",
+   "status": "progress",
+   "steps": [
+    "توليد الجداول",
+    "التوزيع",
+    "التصدير"
+   ],
+   "files": [
+    "https://marxm7788-eng.github.io/exam-platform-demo/"
+   ]
+  },
+  {
+   "id": "T11",
+   "task": "طلب Kapadia",
+   "project": "دعم تكاليف الدراسة",
+   "next_step": "بيانات إضافية من المالك",
+   "due": "2026-12-10",
+   "status": "waiting",
+   "steps": [
+    "العنوان",
+    "تواريخ القيد",
+    "التوصية"
+   ],
+   "files": []
+  },
+  {
+   "id": "T12",
+   "task": "متابعة ردود المنظمات",
+   "project": "دعم تكاليف الدراسة",
+   "next_step": "فحص البريد الثاني",
+   "due": "2026-12-07",
+   "status": "progress",
+   "steps": [],
+   "files": []
+  },
+  {
+   "id": "T13",
+   "task": "لوحة مركز النشاط",
+   "project": "لوحة مركز النشاط",
+   "next_step": "التسجيل المستمر والتأكيد اليومي",
+   "due": "2026-12-05",
+   "status": "progress",
+   "steps": [
+    "النشر",
+    "الصفحات الستة",
+    "التسجيل"
+   ],
+   "files": [
+    "https://marxm7788-eng.github.io/activity-command-center/"
+   ]
+  }
+ ]
+}
