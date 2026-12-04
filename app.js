@@ -169,6 +169,6 @@ async function load(){try{REMOTE=await fetchRemote();lastSync=new Date();err=fal
  ["","2"].forEach(s=>{$("#dot"+s).className="dot"+(err?" err":"");$("#syncText"+s).textContent=t});loaded=true}
 async function refresh(){await load();lastSig=JSON.stringify(DB);render(true)}
 function route(){page=(location.hash||"#overview").slice(1);if(!PAGES.some(p=>p[0]===page))page="overview";closeSheet();render(false)}
-$("#sclose").onclick=closeSheet;$("#scrim").onclick=closeSheet;$("#fab").onclick=chooser;$("#pubBtn").onclick=publishPanel;$("#pubBtn2").onclick=publishPanel;$("#syncBtn").onclick=refresh;
+$("#sclose").onclick=closeSheet;$("#scrim").onclick=closeSheet;$("#fab").onclick=chooser;$("#addBtn2").onclick=chooser;$("#pubBtn").onclick=publishPanel;$("#pubBtn2").onclick=publishPanel;$("#syncBtn").onclick=refresh;
 addEventListener("hashchange",route);addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 (async()=>{await load();lastSig=JSON.stringify(DB);route();setInterval(async()=>{if(sheetOpen()){await load();return}const before=lastSig;await load();lastSig=JSON.stringify(DB);if(lastSig!==before||page==="overview")render(true)},60000)})();
