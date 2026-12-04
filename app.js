@@ -49,9 +49,9 @@ function layout(n,d,c){n.d=d;const vis=MM.collapsed.has(n.id)?[]:n.kids;if(!vis.
 function flat(n,a=[]){a.push(n);n.vis.forEach(k=>flat(k,a));return a}
 function mmPage(){const ps=projects();return `<h1>الخرائط الذهنية</h1><div class="sub">تُبنى تلقائيًا من البيانات. اسحب الخلفية للتحريك، وعجلة الفأرة للتكبير، وانقر مرتين لطي العقدة.</div><div class="tools"><select id="mp"><option value="">كل المشاريع</option>${ps.map(p=>`<option ${p.name===MM.proj?"selected":""}>${esc(p.name)}</option>`).join("")}</select><button class="btn" id="mreset">إعادة الضبط</button><span>${Object.entries(ST).map(([k,v])=>`<span class="pill ${k}">${v}</span>`).join(" ")}</span></div><div class="mmwrap"><svg id="mm"></svg><div class="mmpanel" id="mpanel"></div><div class="mmctl"><button class="btn" id="zi">＋</button><button class="btn" id="zo">－</button></div></div>`}
 function drawMM(){const svg=$("#mm");if(!svg)return;if(!projects().length){svg.outerHTML=empty("لا بيانات لبناء الخريطة");return}
- const root=tree();layout(root,0,{y:0});const ns=flat(root);
+ if(!MM.seeded){DB.tasks.forEach(t=>MM.collapsed.add("t:"+t.id));MM.seeded=1}const root=tree();layout(root,0,{y:0});const ns=flat(root);
  ns.forEach(n=>{if(MM.pos[n.id]){n.x+=MM.pos[n.id].dx;n.y+=MM.pos[n.id].dy}});
- const W=svg.clientWidth,H=svg.clientHeight;if(!MM.init){const ys=ns.map(n=>n.y),sp=Math.max(...ys)-Math.min(...ys)+60;MM.k=Math.min(1,H/sp);MM.tx=W-140*MM.k;MM.ty=H/2-(Math.min(...ys)+Math.max(...ys))/2*MM.k;MM.init=1}
+ const W=svg.clientWidth,H=svg.clientHeight;if(!MM.init){const ys=ns.map(n=>n.y),sp=Math.max(...ys)-Math.min(...ys)+60;MM.k=Math.max(.55,Math.min(1,H/sp));MM.tx=W-140*MM.k;MM.ty=H/2-(Math.min(...ys)+Math.max(...ys))/2*MM.k;MM.init=1}
  let h="";const byId={};ns.forEach(n=>byId[n.id]=n);
  ns.forEach(n=>n.vis.forEach(k=>{h+=`<path d="M${n.x - 90} ${n.y} C${n.x-140} ${n.y},${k.x+140} ${k.y},${k.x+90} ${k.y}" fill="none" stroke="${SC[k.st]}" stroke-opacity=".5" stroke-width="2"/>`}));
  ns.forEach(n=>{const lb=n.label.length>26?n.label.slice(0,25)+"…":n.label;h+=`<g class="node" data-id="${esc(n.id)}" transform="translate(${n.x},${n.y})" style="color:${SC[n.st]};cursor:pointer"><rect x="-90" y="-17" width="180" height="34" rx="14" fill="rgba(12,19,36,.95)" stroke="${SC[n.st]}"/><text text-anchor="middle" y="5">${esc(lb)}</text>${n.kids.length?`<circle cx="-90" cy="0" r="9" fill="${SC[n.st]}" data-tog="${esc(n.id)}"/><text x="-90" y="4" text-anchor="middle" style="fill:#000;font-size:12px;font-weight:700;pointer-events:none">${MM.collapsed.has(n.id)?"+":"−"}</text>`:""}</g>`});
@@ -67,7 +67,7 @@ function mmBind(){const svg=$("#mm");if(!svg)return;let drag=null,pan=null,moved
  svg.ondblclick=e=>{const g=e.target.closest(".node");if(g){const id=g.dataset.id;if(svg._nodes[id].kids.length){MM.collapsed.has(id)?MM.collapsed.delete(id):MM.collapsed.add(id);drawMM()}}};
  svg.onwheel=e=>{e.preventDefault();MM.k=Math.min(2.5,Math.max(.3,MM.k*(e.deltaY<0?1.1:.9)));up()};
  $("#zi").onclick=()=>{MM.k=Math.min(2.5,MM.k*1.2);up()};$("#zo").onclick=()=>{MM.k=Math.max(.3,MM.k/1.2);up()};
- $("#mreset").onclick=()=>{MM.pos={};MM.collapsed=new Set();MM.k=1;MM.init=0;drawMM()};
+ $("#mreset").onclick=()=>{MM.pos={};MM.collapsed=new Set();MM.seeded=0;MM.k=1;MM.init=0;drawMM()};
  $("#mp").onchange=e=>{MM.proj=e.target.value;MM.init=0;drawMM()}}
 /* ---------- router ---------- */
 function render(keep){const m=$("#main");const scroll=m.scrollTop;nav();
