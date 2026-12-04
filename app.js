@@ -129,14 +129,14 @@ function mmBind(){const svg=$("#mm");if(!svg)return;const P=new Map();let drag=n
  const toggle=id=>{MM.collapsed.has(id)?MM.collapsed.delete(id):MM.collapsed.add(id);drawMM()};
  const dist=()=>{const a=[...P.values()];return Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y)};
  const mid=()=>{const a=[...P.values()];return[(a[0].x+a[1].x)/2,(a[0].y+a[1].y)/2]};
- svg.onpointerdown=e=>{P.set(e.pointerId,{x:e.clientX,y:e.clientY});svg.setPointerCapture(e.pointerId);
+ svg.onpointerdown=e=>{P.set(e.pointerId,{x:e.clientX,y:e.clientY});try{svg.setPointerCapture(e.pointerId)}catch(x){}
   if(P.size===2){pinch=dist();drag=null;return}
   moved=false;const tg=e.target.closest("[data-tog]");if(tg){toggle(tg.dataset.tog);P.clear();return}
   const g=e.target.closest(".node");drag=g?{id:g.dataset.id,x:e.clientX,y:e.clientY,node:true}:{x:e.clientX,y:e.clientY,node:false}};
  svg.onpointermove=e=>{if(!P.has(e.pointerId))return;const old=P.get(e.pointerId);P.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(P.size===2&&pinch){const d=dist();const [cx,cy]=mid();zoomAt(cx,cy,d/pinch);pinch=d;moved=true;return}
   if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>5)moved=true;if(!moved)return;
-  if(drag.node){const p=MM.pos[drag.id]||{dx:0,dy:0};p.dx+=dx/MM.k;p.dy+=dy/MM.k;MM.pos[drag.id]=p;drag.x=e.clientX;drag.y=e.clientY;drawMM();svg.setPointerCapture(e.pointerId)}
+  if(drag.node){const p=MM.pos[drag.id]||{dx:0,dy:0};p.dx+=dx/MM.k;p.dy+=dy/MM.k;MM.pos[drag.id]=p;drag.x=e.clientX;drag.y=e.clientY;drawMM();try{svg.setPointerCapture(e.pointerId)}catch(x){}}
   else{MM.tx+=dx;MM.ty+=dy;drag.x=e.clientX;drag.y=e.clientY;up()}};
  const end=e=>{P.delete(e.pointerId);if(P.size<2)pinch=null;
   if(drag&&!moved&&P.size===0){const id=drag.node?drag.id:null;if(id){const t=Date.now();if(t-lastTap<350&&lastId===id){const n=svg._nodes[id];if(n.kids.length)toggle(id);lastTap=0;drag=null;return}lastTap=t;lastId=id;
